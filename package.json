@@ -7,7 +7,8 @@
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
     "docs:preview": "vitepress preview docs",
-    "test": "./scripts/check-docs.sh"
+    "test": "./scripts/check-docs.sh",
+    "docs:merge": "node scripts/gen-single-doc.mjs"
   },
   "devDependencies": {
     "vitepress": "^1.6.4"

@@ -4,6 +4,8 @@
 #   2. 文档内的相对 Markdown 链接必须指向存在的文件
 #   3. 不得残留旧仓库引用（jlxnb）
 #   4. 停用文件必须已删除
+#   5. 锚点链接必须指向真实标题
+#   6. 单文件合并版必须与分页文档同步
 set -u
 cd "$(dirname "$0")/.."
 
@@ -51,6 +53,13 @@ if node scripts/check-anchors.mjs; then
   echo "PASS: 锚点链接完整"
 else
   echo "FAIL: 存在断裂锚点"; fail=1
+fi
+
+echo "== 6. 单文件版是否为最新 =="
+if node scripts/gen-single-doc.mjs --check; then
+  echo "PASS: 单文件版与分页文档一致"
+else
+  echo "FAIL: 单文件版已过期（npm run docs:merge）"; fail=1
 fi
 
 [ "$fail" -eq 0 ] && echo "ALL PASS" || echo "HAS FAILURES"
