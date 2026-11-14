@@ -54,7 +54,7 @@ export default defineConfig({
         text: '快速开始',
         collapsed: false,
         items: [
-          { text: '连接服务器', link: '/connection' },
+          { text: '连接与登录', link: '/connection' },
           { text: '基础设定与游戏规则', link: '/rules' },
         ],
       },

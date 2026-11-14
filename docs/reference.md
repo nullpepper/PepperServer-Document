@@ -2,6 +2,7 @@
 
 ```text
 连接：pepper.ltd:25565（Java） / pepper.ltd:19132（基岩）
+离线账号：用户名 OF-<名字>  首次 /register  之后 /login
 回城：/spawn          回退：/back          弹射：/ej
 圈地：/pclaim create <名>（金锄选区）
 领地传送：/pclaim home
@@ -11,4 +12,4 @@
 称号：/title          动作：/sit /lay /crawl
 ```
 
-> 本文数据于 2026-10-26 从运行中的服务器查询并核对；后续版本变更会更新本文。
+> 本文数据于 2026-11-08 从运行中的服务器查询并核对；后续版本变更会更新本文。
