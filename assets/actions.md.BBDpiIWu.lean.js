@@ -1,0 +1,1 @@
+import{_ as e,o,c as a,a2 as d}from"./chunks/framework.mRCPFc5l.js";const u=JSON.parse('{"title":"13. 休闲动作","description":"","frontmatter":{},"headers":[],"relativePath":"actions.md","filePath":"actions.md"}'),l={name:"actions.md"};function r(i,t,c,s,n,_){return o(),a("div",null,[...t[0]||(t[0]=[d("",9)])])}const g=e(l,[["render",r]]);export{u as __pageData,g as default};
