@@ -141,6 +141,8 @@
 > `/union account give`（拨款）、`/union account set`（设定余额）、`/union account log`（流水）目前暂时关闭，执行会提示「金库升级中」或「尚未开放」。
 >
 > `/union apply` 仍可使用，等同于 `/union join`。
+>
+> 联盟等级靠活跃度自动升级，不需要也不能由玩家手动调整（见 [7.8 联盟等级](/union#_7-8-联盟等级)）。
 
 ## 15.7 联盟领地
 
