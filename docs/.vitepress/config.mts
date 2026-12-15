@@ -2,12 +2,11 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   title: 'PepperCraft',
-  description: 'PepperCraft 服务器文档',
+  description: 'PepperCraft 玩家文档',
   lang: 'zh-CN',
   base: '/',
 
-  // 这两份是内部设计稿（含服务端实现、数据库与插件内部细节），
-  // 不属于玩家文档，故从站点构建中排除；文件仍保留在仓库里备查。
+  // 内部设计稿，不属于玩家文档，从站点构建中排除
   srcExclude: [
     'placeholder-engine-design.md',
     'placeholder-engine-phase2-proposal.md',
@@ -24,24 +23,25 @@ export default defineConfig({
 
     nav: [
       { text: '开始', link: '/intro' },
-      { text: '命令速查', link: '/commands' },
+      { text: '指令速查', link: '/commands' },
       {
         text: '领地与联盟',
         items: [
           { text: '个人领地', link: '/claims' },
-          { text: '联盟', link: '/union' },
+          { text: '联盟系统', link: '/union' },
+          { text: '联盟领地与繁荣度', link: '/union-claims' },
         ],
       },
       {
-        text: '交流',
+        text: '社区与链接',
         items: [
           {
-            text: 'QQ 群',
+            text: '官方 QQ 群 (754966689)',
             link: 'http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=BNDtGXRLBByex13wKAbcFHKLuNgiJZ7J&authKey=luNiluenZMRaSc37Z3NFAexAJUuNLkJBzPV90DtDookyJ3hqNGfUw7AO7u2zNAtd&noverify=0&group_code=754966689',
           },
           {
-            text: '官网',
-            link: 'http://web.pepper.ltd',
+            text: '官方网站',
+            link: 'https://www.pepper.ltd',
           },
         ],
       },
@@ -54,48 +54,53 @@ export default defineConfig({
         text: '快速开始',
         collapsed: false,
         items: [
-          { text: '连接与登录', link: '/connection' },
-          { text: '基础设定与游戏规则', link: '/rules' },
+          { text: '连接、账号与 QQ 群互通', link: '/connection' },
+          { text: '世界设定与进服约定', link: '/rules' },
         ],
       },
       {
-        text: '常用系统',
+        text: '出行与主城',
         collapsed: false,
         items: [
-          { text: '聊天与社交', link: '/chat' },
-          { text: '传送与个人传送点', link: '/teleport' },
-          { text: '经济系统', link: '/economy' },
+          { text: '主城椒谷与高空弹射', link: '/eject' },
+          { text: '传送、家与公共地标', link: '/teleport' },
         ],
       },
       {
-        text: '领地与联盟',
+        text: '经济、领地与联盟',
         collapsed: false,
         items: [
+          { text: '经济与钻石银行', link: '/economy' },
           { text: '个人领地', link: '/claims' },
-          { text: '联盟', link: '/union' },
-          { text: '联盟领地', link: '/union-claims' },
+          { text: '联盟系统', link: '/union' },
+          { text: '联盟领地与繁荣度核心', link: '/union-claims' },
         ],
       },
       {
-        text: '玩法',
+        text: '特色玩法',
         collapsed: false,
         items: [
           { text: '连锁采集', link: '/harvest' },
-          { text: '矿车工作站', link: '/minecart' },
-          { text: '主城弹射', link: '/eject' },
-          { text: '称号系统', link: '/titles' },
-          { text: '休闲动作', link: '/actions' },
+          { text: '万能方块矿车', link: '/minecart' },
         ],
       },
       {
-        text: '其他',
+        text: '社交、语音与个性',
         collapsed: false,
         items: [
-          { text: '基岩版与跨版本', link: '/bedrock' },
-          { text: '命令速查表', link: '/commands' },
+          { text: '聊天、物品展示与图片预览', link: '/chat' },
+          { text: '三端互通语音系统', link: '/voice' },
+          { text: '称号系统', link: '/titles' },
+          { text: '人物动作', link: '/actions' },
+        ],
+      },
+      {
+        text: '速查与帮助',
+        collapsed: false,
+        items: [
+          { text: '常用指令速查表', link: '/commands' },
           { text: '常见问题', link: '/faq' },
-          { text: '本服没有的功能', link: '/unavailable' },
-          { text: '快速参考卡', link: '/reference' },
+          { text: '本服未开放的功能', link: '/unavailable' },
         ],
       },
     ],

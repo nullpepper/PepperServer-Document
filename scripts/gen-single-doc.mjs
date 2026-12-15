@@ -10,9 +10,9 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 
 const ORDER = [
-  'connection', 'rules', 'chat', 'teleport', 'economy', 'claims', 'union',
-  'union-claims', 'harvest', 'minecart', 'eject', 'titles', 'actions',
-  'bedrock', 'commands', 'faq', 'unavailable',
+  'connection', 'rules', 'eject', 'teleport', 'economy', 'claims', 'union',
+  'union-claims', 'harvest', 'minecart', 'chat', 'voice', 'titles', 'actions',
+  'commands', 'faq', 'unavailable',
 ]
 
 const checkOnly = process.argv.includes('--check')
