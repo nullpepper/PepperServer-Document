@@ -1,0 +1,1 @@
+import{_ as o,o as e,c as r,a2 as a}from"./chunks/framework.mRCPFc5l.js";const _=JSON.parse('{"title":"12. 三端互通语音系统","description":"","frontmatter":{},"headers":[],"relativePath":"voice.md","filePath":"voice.md"}'),s={name:"voice.md"};function d(n,t,c,i,l,g){return e(),r("div",null,[...t[0]||(t[0]=[a("",6)])])}const p=o(s,[["render",d]]);export{_ as __pageData,p as default};

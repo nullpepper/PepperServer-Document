@@ -1,0 +1,1 @@
+import{_ as r,o,c as n,a2 as a}from"./chunks/framework.mRCPFc5l.js";const u=JSON.parse('{"title":"7. 联盟系统","description":"","frontmatter":{},"headers":[],"relativePath":"union.md","filePath":"union.md"}'),d={name:"union.md"};function e(s,t,i,l,h,g){return o(),n("div",null,[...t[0]||(t[0]=[a("",9)])])}const _=r(d,[["render",e]]);export{u as __pageData,_ as default};

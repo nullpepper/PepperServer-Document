@@ -1,1 +1,0 @@
-import{_ as d,o as e,c as a,a2 as r}from"./chunks/framework.mRCPFc5l.js";const b=JSON.parse('{"title":"2. 基础设定与游戏规则","description":"","frontmatter":{},"headers":[],"relativePath":"rules.md","filePath":"rules.md"}'),o={name:"rules.md"};function l(s,t,n,i,c,p){return e(),a("div",null,[...t[0]||(t[0]=[r("",26)])])}const u=d(o,[["render",l]]);export{b as __pageData,u as default};

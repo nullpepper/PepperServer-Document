@@ -1,1 +1,0 @@
-import{_ as e,o as d,c as o,a2 as c}from"./chunks/framework.mRCPFc5l.js";const p=JSON.parse('{"title":"3. 聊天与社交","description":"","frontmatter":{},"headers":[],"relativePath":"chat.md","filePath":"chat.md"}'),l={name:"chat.md"};function a(r,t,i,n,s,h){return d(),o("div",null,[...t[0]||(t[0]=[c("",14)])])}const _=e(l,[["render",a]]);export{p as __pageData,_ as default};

@@ -1,0 +1,1 @@
+import{_ as d,o as r,c as e,a2 as o}from"./chunks/framework.mRCPFc5l.js";const h=JSON.parse('{"title":"6. 个人领地","description":"","frontmatter":{},"headers":[],"relativePath":"claims.md","filePath":"claims.md"}'),a={name:"claims.md"};function c(l,t,n,s,i,m){return r(),e("div",null,[...t[0]||(t[0]=[o("",11)])])}const p=d(a,[["render",c]]);export{h as __pageData,p as default};
