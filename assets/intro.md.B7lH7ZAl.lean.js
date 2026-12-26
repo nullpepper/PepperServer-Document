@@ -1,0 +1,1 @@
+import{_ as e,o as r,c as a,a2 as o}from"./chunks/framework.mRCPFc5l.js";const m=JSON.parse('{"title":"PepperCraft 玩家文档","description":"","frontmatter":{},"headers":[],"relativePath":"intro.md","filePath":"intro.md"}'),l={name:"intro.md"};function d(n,t,h,c,i,s){return r(),a("div",null,[...t[0]||(t[0]=[o("",12)])])}const f=e(l,[["render",d]]);export{m as __pageData,f as default};

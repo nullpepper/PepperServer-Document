@@ -1,1 +1,0 @@
-import{_ as e,o,c as t,a2 as r}from"./chunks/framework.mRCPFc5l.js";const _=JSON.parse('{"title":"16. 常见问题","description":"","frontmatter":{},"headers":[],"relativePath":"faq.md","filePath":"faq.md"}'),d={name:"faq.md"};function c(n,a,s,i,l,h){return o(),t("div",null,[...a[0]||(a[0]=[r("",12)])])}const f=e(d,[["render",c]]);export{_ as __pageData,f as default};

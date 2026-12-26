@@ -1,1 +1,0 @@
-import{_ as r,o as d,c as a,a2 as e}from"./chunks/framework.mRCPFc5l.js";const p=JSON.parse('{"title":"2. 世界设定与进服约定","description":"","frontmatter":{},"headers":[],"relativePath":"rules.md","filePath":"rules.md"}'),o={name:"rules.md"};function l(n,t,i,s,h,c){return d(),a("div",null,[...t[0]||(t[0]=[e("",11)])])}const u=r(o,[["render",l]]);export{p as __pageData,u as default};

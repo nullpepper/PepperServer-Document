@@ -1,1 +1,0 @@
-import{_ as e,o as d,c as a,a2 as o}from"./chunks/framework.mRCPFc5l.js";const b=JSON.parse('{"title":"5. 经济与钻石银行","description":"","frontmatter":{},"headers":[],"relativePath":"economy.md","filePath":"economy.md"}'),r={name:"economy.md"};function c(n,t,l,i,s,h){return d(),a("div",null,[...t[0]||(t[0]=[o("",6)])])}const m=e(r,[["render",c]]);export{b as __pageData,m as default};

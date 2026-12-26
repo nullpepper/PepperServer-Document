@@ -1,0 +1,1 @@
+import{_ as t,o,c as d,a2 as c}from"./chunks/framework.mRCPFc5l.js";const p=JSON.parse('{"title":"12. 聊天、物品展示与图片预览","description":"","frontmatter":{},"headers":[],"relativePath":"chat.md","filePath":"chat.md"}'),r={name:"chat.md"};function a(i,e,l,n,s,g){return o(),d("div",null,[...e[0]||(e[0]=[c("",8)])])}const _=t(r,[["render",a]]);export{p as __pageData,_ as default};

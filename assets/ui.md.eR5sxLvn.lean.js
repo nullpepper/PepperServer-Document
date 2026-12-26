@@ -1,0 +1,1 @@
+import{_ as e,o as d,c as o,a2 as c}from"./chunks/framework.mRCPFc5l.js";const p=JSON.parse('{"title":"3. 主菜单、界面风格与资源包","description":"","frontmatter":{},"headers":[],"relativePath":"ui.md","filePath":"ui.md"}'),a={name:"ui.md"};function r(i,t,l,n,s,u){return d(),o("div",null,[...t[0]||(t[0]=[c("",11)])])}const g=e(a,[["render",r]]);export{p as __pageData,g as default};
