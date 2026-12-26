@@ -56,6 +56,7 @@ export default defineConfig({
         items: [
           { text: '连接、账号与 QQ 群互通', link: '/connection' },
           { text: '世界设定与进服约定', link: '/rules' },
+          { text: '主菜单、界面风格与资源包', link: '/ui' },
         ],
       },
       {
@@ -89,6 +90,7 @@ export default defineConfig({
         collapsed: false,
         items: [
           { text: '聊天、物品展示与图片预览', link: '/chat' },
+          { text: 'AI 伙伴：小椒', link: '/peppy' },
           { text: '三端互通语音系统', link: '/voice' },
           { text: '称号系统', link: '/titles' },
           { text: '人物动作', link: '/actions' },

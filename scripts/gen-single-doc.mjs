@@ -10,8 +10,8 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 
 const ORDER = [
-  'connection', 'rules', 'eject', 'teleport', 'economy', 'claims', 'union',
-  'union-claims', 'harvest', 'minecart', 'chat', 'voice', 'titles', 'actions',
+  'connection', 'rules', 'ui', 'eject', 'teleport', 'economy', 'claims', 'union',
+  'union-claims', 'harvest', 'minecart', 'chat', 'peppy', 'voice', 'titles', 'actions',
   'commands', 'faq', 'unavailable',
 ]
 
