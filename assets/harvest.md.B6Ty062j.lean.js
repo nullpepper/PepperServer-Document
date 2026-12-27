@@ -1,1 +1,0 @@
-import{_ as r,o,c as s,a2 as a}from"./chunks/framework.mRCPFc5l.js";const c=JSON.parse('{"title":"10. 连锁采集","description":"","frontmatter":{},"headers":[],"relativePath":"harvest.md","filePath":"harvest.md"}'),n={name:"harvest.md"};function e(d,t,g,h,_,i){return o(),s("div",null,[...t[0]||(t[0]=[a("",4)])])}const p=r(n,[["render",e]]);export{c as __pageData,p as default};

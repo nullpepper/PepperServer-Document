@@ -1,1 +1,0 @@
-import{_ as e,o as d,c as o,a2 as a}from"./chunks/framework.mRCPFc5l.js";const p=JSON.parse('{"title":"15. 称号系统","description":"","frontmatter":{},"headers":[],"relativePath":"titles.md","filePath":"titles.md"}'),r={name:"titles.md"};function c(i,t,l,s,n,_){return d(),o("div",null,[...t[0]||(t[0]=[a("",4)])])}const f=e(r,[["render",c]]);export{p as __pageData,f as default};

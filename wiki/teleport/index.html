@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="auto" data-animations="on" style="--accent:#72cf52">
+  <head>
+    <script>try{const t=JSON.parse(localStorage.getItem("peppercraft:wiki:theme:v1")??localStorage.getItem("lorely:theme:v1"));if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch{}</script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#141b15" />
+    <meta name="description" content="传送 2 秒预热规则、/sethome 设家与槽位扩容费用、/tpa 互传请求及 /back 死亡返回。" />
+    <title>传送、家与公共地标 · PepperCraft</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <noscript>
+      <style>#app .search-trigger,#app .theme-button,#app .menu-button,#app .save-button,#app .toolbar,#app .filter-chips,#app .task-checkbox,#app .nav-count,#app .home-tasks{display:none!important}#app .task-toggle{pointer-events:none}#app .home-bottom{grid-template-columns:1fr}.reading-notice{color:var(--secondary);background:var(--hover);padding:10px 18px;font-size:14px}.reading-notice a{text-decoration:underline}</style>
+    </noscript>
+    <script type="module" crossorigin src="/assets/index-Rxco2w87.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/icons-CqYcbJIA.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-D3w1SgxO.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-Cyupuc9-.css">
+    <link rel="preload" href="/wiki-data.json" as="fetch" crossorigin>
+    <meta name="author" content="PepperCraft" />
+  <meta property="og:site_name" content="PepperCraft" /><meta property="og:title" content="传送、家与公共地标 · PepperCraft" /><meta property="og:description" content="传送 2 秒预热规则、/sethome 设家与槽位扩容费用、/tpa 互传请求及 /back 死亡返回。" /></head>
+  <body>
+    <noscript><div class="workspace reading-notice"><a href="/">返回首页</a> · 启用 JavaScript 后可搜索、收藏和记录进度。</div></noscript>
+    <div id="app"><a href="#main-content" class="skip-link">跳到主要内容</a>
+    <aside class="sidebar" id="sidebar">
+    <a class="brand" href="/"><img class="brand-mark" src="/favicon.svg" width="36" height="36" alt="">PepperCraft</a>
+    <nav aria-label="主导航">
+      <div class="nav-group">
+        <a class="nav-item" href="/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>首页</span>
+  </a>
+        <a class="nav-item" href="/updates/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6h4"/></svg><span>最近更新</span>
+  </a>
+        <a class="nav-item" href="/saved/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"/></svg><span>我的收藏</span>
+  </a>
+        <a class="nav-item" href="/journey/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M13 5h8"/><path d="M13 12h8"/><path d="M13 19h8"/><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/></svg><span>冒险清单</span>
+  </a>
+      </div>
+      <div class="nav-caption">词条分类</div>
+      <div class="nav-group categories-nav">
+        <a class="nav-item" href="/category/start/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/></svg><span>快速开始</span>
+  </a><a class="nav-item active" href="/category/travel/" aria-current="page">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg><span>出行与主城</span>
+  </a><a class="nav-item" href="/category/economy/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M10.5 3 8 9l4 13 4-13-2.5-6"/><path d="M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z"/><path d="M2 9h20"/></svg><span>经济、领地与联盟</span>
+  </a><a class="nav-item" href="/category/gameplay/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="m14 13-8.381 8.38a1 1 0 0 1-3.001-3L11 9.999"/><path d="M15.973 4.027A13 13 0 0 0 5.902 2.373c-1.398.342-1.092 2.158.277 2.601a19.9 19.9 0 0 1 5.822 3.024"/><path d="M16.001 11.999a19.9 19.9 0 0 1 3.024 5.824c.444 1.369 2.26 1.676 2.603.278A13 13 0 0 0 20 8.069"/><path d="M18.352 3.352a1.205 1.205 0 0 0-1.704 0l-5.296 5.296a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l5.296-5.296a1.205 1.205 0 0 0 0-1.704z"/></svg><span>特色玩法</span>
+  </a><a class="nav-item" href="/category/social/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M18 21a8 8 0 0 0-16 0"/><circle cx="10" cy="8" r="5"/><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"/></svg><span>社交、语音与个性</span>
+  </a><a class="nav-item" href="/category/reference/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg><span>速查与帮助</span>
+  </a>
+      </div>
+    </nav>
+    <div class="sidebar-bottom"><a class="nav-item" href="/about/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg><span>关于与链接</span>
+  </a></div>
+  </aside>
+    <button class="mobile-scrim" data-action="menu" aria-label="关闭导航"></button>
+    <div class="workspace">
+      <header class="topbar">
+    <button class="icon-button menu-button" data-action="menu" aria-expanded="false" aria-controls="sidebar" aria-label="打开导航"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></button>
+    <nav class="breadcrumb" aria-label="面包屑">
+      <a href="/" aria-label="首页"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>首页</span></a>
+      <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><a href="/category/travel/">出行与主城</a><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><span aria-current="page">传送、家与公共地标</span>
+    </nav>
+    <div class="header-actions">
+      <button class="search-trigger" data-action="search" aria-haspopup="dialog" aria-label="搜索所有词条"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg><span>搜索词条…</span><kbd>Ctrl K</kbd></button>
+      <button class="icon-button theme-button" data-action="theme" aria-label="切换深色主题"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></button>
+      <a class="icon-button github-button" href="https://github.com/nullpepper/PepperServer-Document" target="_blank" rel="noopener noreferrer" aria-label="打开 GitHub（新标签页）" title="GitHub"><svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a>
+    </div>
+  </header>
+      <main id="main-content" class="main-content"><div class="article-layout">
+    <article class="article-main">
+      <header class="article-header">
+        <div class="article-title"><img src="/sprites/first-night.png" class="entry-sprite" width="48" height="48" alt=""><h1>传送、家与公共地标</h1></div>
+        <div class="article-actions">
+          <div class="article-tags"><span class="tag">传送</span><span class="tag">家</span><span class="tag">地标</span><span class="tag">出行</span></div>
+          <time class="article-updated" datetime="2026-12-27"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6h4"/></svg>2026.12.27</time>
+          <button class="icon-button save-button " type="button" data-action="save" data-slug="teleport" aria-pressed="false" aria-label="收藏传送、家与公共地标" title="收藏词条"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"/></svg></button>
+        </div>
+      </header>
+      
+      <div class="prose"><h2 id="传送通用规则">传送通用规则</h2>
+<ul>
+<li><strong>传送预热</strong>：执行传送后需原地等待 <strong>2 秒</strong>读条（显示在物品栏上方），期间<strong>移动或受到伤害会取消传送</strong>。</li>
+<li><strong>传送请求</strong>：向其他玩家发送的 <code>/tpa</code> 或 <code>/tpahere</code> 请求有效期为 <strong>60 秒</strong>。</li>
+</ul>
+<h2 id="常用传送指令">常用传送指令</h2>
+<div class="mc-command">
+    <div class="mc-command-line">
+      <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M12 19h8"/><path d="m4 17 6-6-6-6"/></svg>
+      <code><b>/sethome</b> <span>&lt;名称&gt;</span></code>
+      <button type="button" class="icon-button mc-command-copy" data-copy="指令" aria-label="复制指令" title="复制指令"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg></button>
+    </div>
+    <div class="mc-command-description">设置个人家（同名会覆盖；英文/数字/下划线 3–16 字，含中文 2–16 字，区分大小写）</div>
+    <dl class="mc-command-args"><div><dt>&lt;名称&gt;</dt><dd>家点名称，如 home</dd></div></dl>
+    
+  </div>
+<div class="mc-command">
+    <div class="mc-command-line">
+      <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M12 19h8"/><path d="m4 17 6-6-6-6"/></svg>
+      <code><b>/tpa</b> <span>&lt;玩家名&gt;</span></code>
+      <button type="button" class="icon-button mc-command-copy" data-copy="指令" aria-label="复制指令" title="复制指令"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg></button>
+    </div>
+    <div class="mc-command-description">请求传送到指定玩家身边（有效期 60 秒，对方输入 /tpaccept 同意或 /tpdeny 拒绝）</div>
+    <dl class="mc-command-args"><div><dt>&lt;玩家名&gt;</dt><dd>目标玩家的游戏 ID</dd></div></dl>
+    
+  </div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>指令</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/spawn</code></td>
+<td>返回主城出生点（详见[[eject</td>
+</tr>
+<tr>
+<td><code>/sethome &lt;名称&gt;</code></td>
+<td>设置个人家（同名会覆盖；英文/数字/下划线 3–16 字，含中文 2–16 字，区分大小写）</td>
+</tr>
+<tr>
+<td><code>/home [名称]</code></td>
+<td>传送到指定家</td>
+</tr>
+<tr>
+<td><code>/delhome &lt;名称&gt;</code></td>
+<td>删除指定家</td>
+</tr>
+<tr>
+<td><code>/listhomes</code>（别名 <code>/homes</code>）</td>
+<td>查看自己的家列表与槽位</td>
+</tr>
+<tr>
+<td><code>/phome &lt;玩家名&gt;.&lt;家名&gt;</code></td>
+<td>传送到其他玩家公开的家</td>
+</tr>
+<tr>
+<td><code>/warp &lt;地名&gt;</code></td>
+<td>传送到公共地标</td>
+</tr>
+<tr>
+<td><code>/tpa &lt;玩家名&gt;</code></td>
+<td>请求传送到对方身边</td>
+</tr>
+<tr>
+<td><code>/tpahere &lt;玩家名&gt;</code></td>
+<td>请求对方传送到自己身边</td>
+</tr>
+<tr>
+<td><code>/tpaccept</code> / <code>/tpdeny</code></td>
+<td>接受或拒绝传送请求</td>
+</tr>
+<tr>
+<td><code>/tpignore</code></td>
+<td>切换是否自动忽略所有传送请求</td>
+</tr>
+<tr>
+<td><code>/back</code></td>
+<td>返回上一次位置（<strong>支持死亡后直接返回死亡点</strong>）</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="家槽位与公开家费用">家槽位与公开家费用</h2>
+<ul>
+<li><strong>个人家上限</strong>：每位玩家最多可拥有 <strong>16 个家</strong>，其中前 <strong>8 个免费</strong>；从第 9 个起，每扩充 1 个家槽位需花费 <strong>8 钻石</strong>（从<a href="/wiki/economy/" class="wiki-link" data-slug="economy">钻石银行</a>扣除）。</li>
+<li><strong>公开家上限</strong>：每位玩家最多可将 <strong>5 个家</strong>设为公开家（供他人通过 <code>/phome</code> 访问），每次设为公开需花费 <strong>16 钻石</strong>。</li>
+</ul>
+</div>
+      <section class="article-backlinks"><h2>相关词条</h2><div class="backlinks"><a href="/wiki/intro/"><span>玩家文档总览</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a><a href="/wiki/ui/"><span>主菜单、界面风格与资源包</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a><a href="/wiki/economy/"><span>经济与钻石银行</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div></section>
+    </article>
+    <aside class="article-aside">
+      <section class="info-card"><h2><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg>词条速览</h2><dl class="stats-list"><div><dt>传送预热</dt><dd>2 秒</dd></div><div><dt>请求有效期</dt><dd>60 秒</dd></div><div><dt>免费家数量</dt><dd>8 个（上限 16 个）</dd></div><div><dt>扩充费用</dt><dd>8 钻石 / 个</dd></div><div><dt>公开家费用</dt><dd>16 钻石 / 次（上限 5 个）</dd></div></dl></section>
+      
+      <section class="info-card"><h2><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>目录</h2><nav aria-label="词条目录"><ul class="toc-list"><li data-level="2"><a href="#传送通用规则">传送通用规则</a></li><li data-level="2"><a href="#常用传送指令">常用传送指令</a></li><li data-level="2"><a href="#家槽位与公开家费用">家槽位与公开家费用</a></li></ul></nav></section>
+    </aside>
+  </div></main>
+      <footer class="site-footer">
+    
+    <p class="footer-author">Made with 💗 by <span>PepperCraft</span></p>
+  </footer>
+    </div>
+    <div id="overlay-root"></div><div id="toast" role="status" aria-live="polite"></div></div></body>
+</html>

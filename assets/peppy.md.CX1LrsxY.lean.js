@@ -1,1 +1,0 @@
-import{_ as e,o,c as d,a2 as r}from"./chunks/framework.mRCPFc5l.js";const h=JSON.parse('{"title":"13. AI 伙伴：小椒","description":"","frontmatter":{},"headers":[],"relativePath":"peppy.md","filePath":"peppy.md"}'),a={name:"peppy.md"};function c(s,t,n,l,p,i){return o(),d("div",null,[...t[0]||(t[0]=[r("",10)])])}const _=e(a,[["render",c]]);export{h as __pageData,_ as default};

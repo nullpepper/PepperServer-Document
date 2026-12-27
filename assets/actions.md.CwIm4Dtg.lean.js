@@ -1,1 +1,0 @@
-import{_ as a,o as e,c as d,a2 as o}from"./chunks/framework.mRCPFc5l.js";const p=JSON.parse('{"title":"16. 人物动作","description":"","frontmatter":{},"headers":[],"relativePath":"actions.md","filePath":"actions.md"}'),r={name:"actions.md"};function n(s,t,i,c,l,h){return e(),d("div",null,[...t[0]||(t[0]=[o("",6)])])}const f=a(r,[["render",n]]);export{p as __pageData,f as default};

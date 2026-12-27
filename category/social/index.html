@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="auto" data-animations="on" style="--accent:#72cf52">
+  <head>
+    <script>try{const t=JSON.parse(localStorage.getItem("peppercraft:wiki:theme:v1")??localStorage.getItem("lorely:theme:v1"));if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch{}</script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#141b15" />
+    <meta name="description" content="聊天展示、图片预览、AI 伙伴小椒、语音、称号与动作" />
+    <title>社交、语音与个性 · PepperCraft</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <noscript>
+      <style>#app .search-trigger,#app .theme-button,#app .menu-button,#app .save-button,#app .toolbar,#app .filter-chips,#app .task-checkbox,#app .nav-count,#app .home-tasks{display:none!important}#app .task-toggle{pointer-events:none}#app .home-bottom{grid-template-columns:1fr}.reading-notice{color:var(--secondary);background:var(--hover);padding:10px 18px;font-size:14px}.reading-notice a{text-decoration:underline}</style>
+    </noscript>
+    <script type="module" crossorigin src="/assets/index-Rxco2w87.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/icons-CqYcbJIA.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-D3w1SgxO.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-Cyupuc9-.css">
+    <link rel="preload" href="/wiki-data.json" as="fetch" crossorigin>
+    <meta name="author" content="PepperCraft" />
+  <meta property="og:site_name" content="PepperCraft" /><meta property="og:title" content="社交、语音与个性 · PepperCraft" /><meta property="og:description" content="聊天展示、图片预览、AI 伙伴小椒、语音、称号与动作" /></head>
+  <body>
+    <noscript><div class="workspace reading-notice"><a href="/">返回首页</a> · 启用 JavaScript 后可搜索、收藏和记录进度。</div></noscript>
+    <div id="app"><a href="#main-content" class="skip-link">跳到主要内容</a>
+    <aside class="sidebar" id="sidebar">
+    <a class="brand" href="/"><img class="brand-mark" src="/favicon.svg" width="36" height="36" alt="">PepperCraft</a>
+    <nav aria-label="主导航">
+      <div class="nav-group">
+        <a class="nav-item" href="/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>首页</span>
+  </a>
+        <a class="nav-item" href="/updates/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6h4"/></svg><span>最近更新</span>
+  </a>
+        <a class="nav-item" href="/saved/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"/></svg><span>我的收藏</span>
+  </a>
+        <a class="nav-item" href="/journey/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M13 5h8"/><path d="M13 12h8"/><path d="M13 19h8"/><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/></svg><span>冒险清单</span>
+  </a>
+      </div>
+      <div class="nav-caption">词条分类</div>
+      <div class="nav-group categories-nav">
+        <a class="nav-item" href="/category/start/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/></svg><span>快速开始</span>
+  </a><a class="nav-item" href="/category/travel/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg><span>出行与主城</span>
+  </a><a class="nav-item" href="/category/economy/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M10.5 3 8 9l4 13 4-13-2.5-6"/><path d="M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z"/><path d="M2 9h20"/></svg><span>经济、领地与联盟</span>
+  </a><a class="nav-item" href="/category/gameplay/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="m14 13-8.381 8.38a1 1 0 0 1-3.001-3L11 9.999"/><path d="M15.973 4.027A13 13 0 0 0 5.902 2.373c-1.398.342-1.092 2.158.277 2.601a19.9 19.9 0 0 1 5.822 3.024"/><path d="M16.001 11.999a19.9 19.9 0 0 1 3.024 5.824c.444 1.369 2.26 1.676 2.603.278A13 13 0 0 0 20 8.069"/><path d="M18.352 3.352a1.205 1.205 0 0 0-1.704 0l-5.296 5.296a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l5.296-5.296a1.205 1.205 0 0 0 0-1.704z"/></svg><span>特色玩法</span>
+  </a><a class="nav-item active" href="/category/social/" aria-current="page">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M18 21a8 8 0 0 0-16 0"/><circle cx="10" cy="8" r="5"/><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"/></svg><span>社交、语音与个性</span>
+  </a><a class="nav-item" href="/category/reference/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg><span>速查与帮助</span>
+  </a>
+      </div>
+    </nav>
+    <div class="sidebar-bottom"><a class="nav-item" href="/about/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg><span>关于与链接</span>
+  </a></div>
+  </aside>
+    <button class="mobile-scrim" data-action="menu" aria-label="关闭导航"></button>
+    <div class="workspace">
+      <header class="topbar">
+    <button class="icon-button menu-button" data-action="menu" aria-expanded="false" aria-controls="sidebar" aria-label="打开导航"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></button>
+    <nav class="breadcrumb" aria-label="面包屑">
+      <a href="/" aria-label="首页"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>首页</span></a>
+      <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><span aria-current="page">社交、语音与个性</span>
+    </nav>
+    <div class="header-actions">
+      <button class="search-trigger" data-action="search" aria-haspopup="dialog" aria-label="搜索所有词条"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg><span>搜索词条…</span><kbd>Ctrl K</kbd></button>
+      <button class="icon-button theme-button" data-action="theme" aria-label="切换深色主题"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></button>
+      <a class="icon-button github-button" href="https://github.com/nullpepper/PepperServer-Document" target="_blank" rel="noopener noreferrer" aria-label="打开 GitHub（新标签页）" title="GitHub"><svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a>
+    </div>
+  </header>
+      <main id="main-content" class="main-content"><section class="collection-page">
+    <header class="page-heading"><div><h1>社交、语音与个性</h1><p>聊天展示、图片预览、AI 伙伴小椒、语音、称号与动作</p></div></header>
+    <div class="collection-panel">
+      <div class="toolbar"><label class="search-field"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg><input id="collection-search" type="search" placeholder="搜索社交、语音与个性…" aria-label="在社交、语音与个性中搜索" autocomplete="off" /></label><label class="sort-field"><span>排序</span><select id="sort-control" aria-label="词条排序"><option value="updated">最近更新</option><option value="title">名称顺序</option></select><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label></div>
+      <div class="collection-filters"><div class="filter-chips"><button class="chip is-active" type="button" data-action="filter" data-filter="" aria-pressed="true">全部</button><button class="chip" type="button" data-action="filter" data-filter="动作" aria-pressed="false">动作</button><button class="chip" type="button" data-action="filter" data-filter="趣味" aria-pressed="false">趣味</button><button class="chip" type="button" data-action="filter" data-filter="社交" aria-pressed="false">社交</button><button class="chip" type="button" data-action="filter" data-filter="聊天" aria-pressed="false">聊天</button><button class="chip" type="button" data-action="filter" data-filter="图片" aria-pressed="false">图片</button><button class="chip" type="button" data-action="filter" data-filter="展示" aria-pressed="false">展示</button><button class="chip" type="button" data-action="filter" data-filter="AI" aria-pressed="false">AI</button><button class="chip" type="button" data-action="filter" data-filter="小椒" aria-pressed="false">小椒</button><button class="chip" type="button" data-action="filter" data-filter="QQ群" aria-pressed="false">QQ群</button><button class="chip" type="button" data-action="filter" data-filter="称号" aria-pressed="false">称号</button><button class="chip" type="button" data-action="filter" data-filter="个性" aria-pressed="false">个性</button><button class="chip" type="button" data-action="filter" data-filter="语音" aria-pressed="false">语音</button><button class="chip" type="button" data-action="filter" data-filter="联盟" aria-pressed="false">联盟</button><button class="chip" type="button" data-action="filter" data-filter="模组" aria-pressed="false">模组</button></div><span class="result-summary"><strong id="result-count" aria-live="polite">5</strong> 个词条</span></div>
+      <div id="collection-results" class="entry-list"><div class="entry-row">
+    <a class="entry-link" href="/wiki/titles/">
+      <span class="entry-symbol"><img src="/sprites/plains.png" class="entry-sprite" width="32" height="32" alt=""></span>
+      <span class="entry-copy"><strong>称号系统</strong><span>通过 /title 自由切换佩戴活动或成就获得的称号，全面接入全服三档界面风格。</span><span class="entry-tags"><span>称号</span><span>个性</span></span></span>
+    </a>
+    <span class="entry-meta"><time datetime="2026-12-27">2026.12.27</time></span>
+    <button class="icon-button save-button " type="button" data-action="save" data-slug="titles" aria-pressed="false" aria-label="收藏称号系统" title="收藏词条"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"/></svg></button>
+  </div><div class="entry-row">
+    <a class="entry-link" href="/wiki/chat/">
+      <span class="entry-symbol"><img src="/sprites/villager.png" class="entry-sprite" width="32" height="32" alt=""></span>
+      <span class="entry-copy"><strong>聊天、物品展示与图片预览</strong><span>私聊与离线邮件、聊天栏物品/背包/末影箱展示、命令一键补全，以及高清全景地图墙图片预览。</span><span class="entry-tags"><span>聊天</span><span>社交</span></span></span>
+    </a>
+    <span class="entry-meta"><time datetime="2026-12-27">2026.12.27</time></span>
+    <button class="icon-button save-button " type="button" data-action="save" data-slug="chat" aria-pressed="false" aria-label="收藏聊天、物品展示与图片预览" title="收藏词条"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"/></svg></button>
+  </div><div class="entry-row">
+    <a class="entry-link" href="/wiki/actions/">
+      <span class="entry-symbol"><img src="/sprites/stick.png" class="entry-sprite" width="32" height="32" alt=""></span>
+      <span class="entry-copy"><strong>人物动作</strong><span>空手右键坐楼梯或骑乘玩家，以及 /sit、/lay、/bellyflop、/spin、/crawl 等趣味休闲动作指令。</span><span class="entry-tags"><span>动作</span><span>趣味</span></span></span>
+    </a>
+    <span class="entry-meta"><time datetime="2026-12-27">2026.12.27</time></span>
+    <button class="icon-button save-button " type="button" data-action="save" data-slug="actions" aria-pressed="false" aria-label="收藏人物动作" title="收藏词条"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"/></svg></button>
+  </div><div class="entry-row">
+    <a class="entry-link" href="/wiki/voice/">
+      <span class="entry-symbol"><img src="/sprites/voice.png" class="entry-sprite" width="32" height="32" alt=""></span>
+      <span class="entry-copy"><strong>三端互通语音系统</strong><span>免装模组浏览器语音、Plasmo Voice 与 Simple Voice Chat 三端完整桥接互通，支持 128 格联盟语音叠加。</span><span class="entry-tags"><span>语音</span><span>社交</span></span></span>
+    </a>
+    <span class="entry-meta"><time datetime="2026-12-27">2026.12.27</time></span>
+    <button class="icon-button save-button " type="button" data-action="save" data-slug="voice" aria-pressed="false" aria-label="收藏三端互通语音系统" title="收藏词条"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"/></svg></button>
+  </div><div class="entry-row">
+    <a class="entry-link" href="/wiki/peppy/">
+      <span class="entry-symbol"><img src="/sprites/apple.png" class="entry-sprite" width="32" height="32" alt=""></span>
+      <span class="entry-copy"><strong>AI 伙伴：小椒</strong><span>PepperCraft 专属 AI 社区伙伴「小椒（Peppy）」，支持游戏内私聊、QQ 私聊与官方群互动，可切换 6 种性格。</span><span class="entry-tags"><span>AI</span><span>小椒</span></span></span>
+    </a>
+    <span class="entry-meta"><time datetime="2026-12-27">2026.12.27</time></span>
+    <button class="icon-button save-button " type="button" data-action="save" data-slug="peppy" aria-pressed="false" aria-label="收藏AI 伙伴：小椒" title="收藏词条"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="icon " aria-hidden="true"><path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"/></svg></button>
+  </div></div>
+    </div>
+  </section></main>
+      <footer class="site-footer">
+    
+    <p class="footer-author">Made with 💗 by <span>PepperCraft</span></p>
+  </footer>
+    </div>
+    <div id="overlay-root"></div><div id="toast" role="status" aria-live="polite"></div></div></body>
+</html>
