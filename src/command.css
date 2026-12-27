@@ -1,0 +1,41 @@
+.mc-command {
+  margin: 16px 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  font-size: 14px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.mc-command-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px 6px 14px;
+  min-height: 50px;
+  background: var(--canvas);
+  border-radius: 9px;
+  color: var(--green);
+}
+.mc-command-line:not(:only-child) { border-radius: 9px 9px 0 0; border-bottom: 1px solid var(--border); }
+.mc-command .mc-command-line code {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  color: var(--secondary);
+  font: 14px/1.65 ui-monospace, monospace;
+  white-space: pre-wrap;
+}
+.mc-command-line code b { color: var(--ink); }
+.mc-command-line code span { color: var(--green); }
+.mc-command .mc-command-copy { display: none; }
+.interactive .mc-command .mc-command-copy { display: inline-flex; }
+.mc-command-description, .mc-command-args, .mc-command-meta { margin: 10px 14px; }
+.mc-command-args > div { display: grid; grid-template-columns: fit-content(35%) minmax(0, 1fr); gap: 10px; }
+.mc-command-args > div + div { margin-top: 4px; }
+.mc-command-args dt { color: var(--green); font-weight: 500; }
+.mc-command-args dd { margin: 0; }
+.mc-command-meta { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--muted); font-size: 13px; }
+.mc-command-meta > span { display: flex; align-items: center; gap: 6px; }
+.mc-command-meta b { font-weight: 500; color: var(--secondary); }

@@ -1,0 +1,67 @@
+ul.mc-team {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(212px, (100% - 24px) / 3)), 1fr));
+  gap: 12px;
+  padding: 0;
+  margin: 16px 0;
+  list-style: none;
+  overflow-wrap: anywhere;
+}
+.prose .mc-member {
+  min-width: 0;
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  font-size: 14px;
+  line-height: 1.65;
+}
+.mc-member-head { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 12px; align-items: center; }
+.mc-member-head strong { font-size: 16px; line-height: 1.45; }
+.mc-member-head a { color: var(--ink); text-decoration: none; border-radius: 3px; }
+.mc-member-head a .icon { margin-left: 4px; color: var(--muted); vertical-align: -2px; }
+.mc-member-head a:is(:hover, :focus-visible), .mc-member-head a:is(:hover, :focus-visible) .icon { color: var(--green); }
+.mc-member-role { display: block; margin-top: 2px; color: var(--green); font-size: 13px; }
+.mc-member-description { margin-top: 10px; white-space: pre-line; }
+
+.mc-avatar {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 9px;
+  overflow: hidden;
+  background: var(--active);
+  color: var(--green);
+  font-size: 20px;
+  font-weight: 600;
+}
+.mc-avatar img { margin: 0; border-radius: 0; width: 100%; height: 100%; object-fit: cover; }
+/* Face and headwear start at (8, 8) and (40, 8) on both 64×64 and 64×32 sheets. */
+.mc-avatar-skin img {
+  position: absolute;
+  /* Give the cropped sheet a visible intersection before its intrinsic size is known. */
+  aspect-ratio: auto 1;
+  top: -100%;
+  left: -100%;
+  max-width: none;
+  width: 800%;
+  height: auto;
+  image-rendering: pixelated;
+}
+.mc-avatar-skin img + img, .mc-avatar-skin lorely-image + lorely-image img { left: -500%; }
+.mc-avatar-skin { transition: var(--motion, box-shadow .15s); }
+.mc-avatar-skin:has(> button:is(:hover, :focus-visible)) { box-shadow: 0 0 0 2px var(--accent); }
+@media (forced-colors: active) {
+  .mc-avatar-skin:has(> button:is(:hover, :focus-visible)) { outline: 2px solid Highlight; }
+}
+.mc-avatar-skin button { display: none; }
+.interactive .mc-avatar-skin button {
+  display: block;
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  outline: none;
+}

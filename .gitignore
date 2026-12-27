@@ -1,26 +1,16 @@
-# Dependencies
-/node_modules
-
-# VitePress build output
-/docs/.vitepress/dist
-/docs/.vitepress/cache
-
-# Legacy Docusaurus artifacts
-/build
-.docusaurus
-.cache-loader
-
-# Misc
+node_modules/
+dist/
+tests/*
+!tests/about.test.mjs
+!tests/minecraft.test.mjs
+!tests/minecraft-text.test.mjs
+!tests/packed-images.test.mjs
+/private-images/
+.vite/
+.wrangler/
+.env
+.env.*
+!.env.example
 .DS_Store
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-npm-debug.log*
-yarn-debug.log*
-pnpm-debug.log*
-/.idea
-
-# Java prototype build output (javac -d . Engine.java EngineTest.java)
-*.class
+Thumbs.db
+/promo/

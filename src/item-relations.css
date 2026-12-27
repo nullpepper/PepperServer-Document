@@ -1,0 +1,65 @@
+.mc-relations {
+  container-type: inline-size;
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.mc-relations h2 { display: flex; align-items: center; gap: 8px; margin-bottom: 0; }
+.mc-relations h2 span {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 1px 6px;
+  background: var(--canvas);
+  color: var(--muted);
+  border-radius: 5px;
+}
+.mc-relations ul { margin: 0; padding: 0; list-style: none; }
+.mc-relations li {
+  display: grid;
+  grid-template-columns: minmax(116px, 22%) minmax(0, 1fr);
+  gap: 8px 18px;
+  align-items: center;
+  padding: 12px 0;
+  margin: 0;
+}
+.mc-relations li + li, .mc-relations details { border-top: 1px solid var(--border); }
+.mc-relations a, .mc-current, .mc-addend, .mc-yield, .mc-flow, .mc-fuel {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  min-width: 0;
+  text-decoration: none;
+}
+.mc-relations .mc-method {
+  justify-self: start;
+  font-size: 13px;
+  color: var(--secondary);
+}
+.mc-relations .mc-method .icon { color: var(--muted); }
+.mc-relations a { border-radius: 4px; }
+.mc-relations a:hover { color: var(--green); text-decoration: underline; }
+.mc-flow { flex-wrap: wrap; gap: 8px; }
+.mc-relations .entry-sprite { margin: 0; border-radius: 0; }
+.mc-current { color: var(--ink); font-weight: 600; }
+.mc-flow small { font-size: 12px; color: var(--secondary); }
+.mc-addend, .mc-yield { gap: 8px; }
+.mc-plus, .mc-yield > .icon, .mc-fuel { color: var(--muted); }
+.mc-fuel { padding: 3px 7px; background: var(--canvas); font-size: 12px; border-radius: 5px; }
+.mc-relations summary {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 0;
+  cursor: pointer;
+  list-style: none;
+  color: var(--green);
+  font-size: 13px;
+}
+.mc-relations summary::-webkit-details-marker { display: none; }
+.mc-relations details[open] summary .icon { transform: rotate(180deg); }
+@container (max-width: 530px) {
+  .mc-relations li { grid-template-columns: minmax(0, 1fr); }
+  .mc-flow { font-size: 13px; gap: 6px; }
+}

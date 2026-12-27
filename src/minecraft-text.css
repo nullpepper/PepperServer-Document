@@ -1,0 +1,23 @@
+.mc-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.mc-text-block { margin: 0 0 14px; }
+
+.mc-text > span, .mc-server-motd.is-colored > span {
+  /* Vary the lightness limit with the source color to preserve gradients. */
+  color: light-dark(
+    oklch(from var(--mc-color) min(l, .35 + .16 * l) c h),
+    oklch(from var(--mc-color) max(l, .73 + .12 * l) c h)
+  );
+}
+@supports not (color: oklch(from red min(l, .5) c h)) {
+  .mc-text > span, .mc-server-motd.is-colored > span {
+    color: color-mix(in srgb, var(--mc-color) 30%, var(--ink));
+  }
+}
+
+.item-tooltip :is(.item-lore, .item-enchantments) > span {
+  color: var(--mc-color, inherit);
+  color: oklch(from var(--mc-color, currentColor) max(l, .6 + .1 * l) c h);
+}

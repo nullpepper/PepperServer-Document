@@ -1,0 +1,144 @@
+@import url('./command.css');
+@import url('./server.css');
+@import url('./permissions.css');
+@import url('./team.css');
+@import url('./skin.css');
+@import url('./trade.css');
+@import url('./item-relations.css');
+@import url('./minecraft-text.css');
+
+.prose .mc-item {
+  padding: 2px 4px;
+  margin-inline: 1px;
+  background: var(--hover);
+  color: var(--green);
+  border-radius: 5px;
+  text-decoration: none;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.prose .mc-item:hover { background: var(--active); }
+.prose .mc-item :is(.entry-sprite, .icon) {
+  display: inline-block;
+  margin: 0 4px 0 0;
+  vertical-align: -0.14em;
+  border-radius: 0;
+}
+
+.mc-crafting {
+  scroll-margin-top: 84px;
+  margin: 16px 0;
+  padding: 20px 8px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--canvas);
+  font-size: 14px;
+  line-height: 1.4;
+  container-type: inline-size;
+}
+.mc-recipe {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(10px, 5cqi, 32px);
+}
+.mc-crafting:is(:target, .hash-target) { border-color: var(--focus-border); box-shadow: 0 0 0 2px var(--focus-halo); }
+.mc-grid { display: grid; grid-template-columns: repeat(3, 48px); gap: 4px; }
+.mc-grid-2 { grid-template-columns: repeat(2, 48px); }
+.mc-crafting .mc-slot {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-decoration: none;
+}
+.mc-grid > span.mc-slot { background: color-mix(in srgb, var(--border) 36%, var(--canvas)); border-color: transparent; }
+.mc-crafting a.mc-slot > span { font-size: 11px; overflow: hidden; max-height: 2.8em; text-align: center; }
+.mc-crafting .entry-sprite { margin: 0; border-radius: 0; }
+.mc-arrow { display: grid; justify-items: center; gap: 4px; color: var(--muted); font-size: 12px; }
+.mc-crafting .mc-result {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  width: 88px;
+  text-align: center;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--ink);
+  border-radius: 10px;
+}
+.mc-result .mc-slot { width: 68px; border-radius: 10px; border-color: var(--control-hover); background: var(--hover); }
+.mc-result > span:last-child { text-wrap: balance; }
+.mc-crafting a.mc-slot:is(:hover, :focus-visible), .mc-result:is(:hover, :focus-visible) .mc-slot {
+  background: var(--active);
+  border-color: var(--focus-border);
+}
+.mc-quantity {
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  padding: 1px 5px;
+  background: var(--ink);
+  color: var(--surface);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  border-radius: 5px;
+}
+
+/* Workstation inputs follow the in-game slot order. */
+.mc-station {
+  --slot: 48px;
+  --space: 8px;
+  display: grid;
+  justify-items: center;
+  gap: var(--space);
+  color: var(--muted);
+  font-size: 12px;
+}
+.mc-station .mc-slot { width: var(--slot); }
+.mc-station .mc-empty { background: transparent; border-style: dashed; color: var(--muted); }
+.mc-station + .mc-arrow span { width: auto; white-space: nowrap; }
+.mc-part { display: grid; justify-items: center; gap: 6px; }
+.mc-furnace { gap: 4px 8px; grid-template-columns: auto var(--slot); }
+.mc-furnace .mc-part { grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; }
+.mc-furnace .mc-slot { grid-area: 1 / 2; }
+.mc-heat { grid-column: 2; color: light-dark(#bd5a14, #ffaf5b); fill: color-mix(in srgb, currentColor 18%, transparent); }
+.mc-smithing { grid-auto-flow: column; gap: 4px; }
+.mc-smithing > .icon { margin-top: calc((var(--slot) - 14px) / 2); }
+.mc-brewing { grid-template-columns: repeat(3, var(--slot)); row-gap: 22px; }
+.mc-brewing .mc-part > .mc-slot { grid-row: 2; }
+.mc-bottles { grid-column: 1 / -1; display: flex; gap: var(--space); position: relative; }
+.mc-bottles::before, .mc-bottles::after {
+  content: '';
+  position: absolute;
+  bottom: calc(100% + 3px);
+  border: 2px solid var(--control-hover);
+}
+.mc-bottles::before { inset-inline: calc(var(--slot) / 2 - 1px); height: 7px; border-bottom: 0; border-radius: 6px 6px 0 0; }
+.mc-bottles::after { left: calc(50% - 1px); height: 16px; border-width: 0 0 0 2px; }
+@container (max-width: 350px) {
+  .mc-station { --slot: 40px; --space: 4px; }
+  .mc-smithing { gap: 2px; }
+  .mc-grid { grid-template-columns: repeat(3, 40px); gap: 3px; }
+  .mc-grid-2 { grid-template-columns: repeat(2, 40px); }
+  .mc-crafting .mc-result { width: 76px; font-size: 13px; }
+  .mc-result .mc-slot { width: 56px; }
+}
+@container (max-width: 310px) {
+  .mc-smithing { gap: 4px; }
+  .mc-smithing > .icon { display: none; }
+}
+@container (max-width: 280px) {
+  .mc-recipe { gap: 6px; }
+  .mc-crafting .mc-result { width: 60px; font-size: 12px; }
+  .mc-arrow span { width: 2em; text-align: center; }
+}
+@container (max-width: 235px) {
+  .mc-recipe { flex-direction: column; gap: 12px; }
+  .mc-arrow { display: flex; align-items: center; }
+  .mc-arrow .icon { transform: rotate(90deg); }
+  .mc-arrow span, .mc-crafting .mc-result { width: auto; }
+}

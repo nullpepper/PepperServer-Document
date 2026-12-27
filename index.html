@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#141b15" />
+    <meta name="description" content="PepperCraft 玩家 Wiki —— 基于原版，忠于原版 · 简洁，创新。" />
+    <title>PepperCraft · Minecraft Wiki</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <noscript>
+      <style>
+        #app .search-trigger, #app .theme-button, #app .menu-button, #app .save-button, #app .toolbar,
+        #app .filter-chips, #app .task-checkbox, #app .nav-count, #app .home-tasks { display: none !important; }
+        #app .task-toggle { pointer-events: none; }
+        #app .home-bottom { grid-template-columns: 1fr; }
+        .reading-notice { color: var(--secondary); background: var(--hover); padding: 10px 18px; font-size: 14px; }
+        .reading-notice a { text-decoration: underline; }
+      </style>
+    </noscript>
+  </head>
+  <body>
+    <noscript><div class="workspace reading-notice"><a href="%BASE_URL%">返回首页</a> · 启用 JavaScript 后可搜索、收藏和记录进度。</div></noscript>
+    <div id="app">
+      <div class="boot" role="status">
+        <!--wiki-brand-->
+        <span class="load-track" aria-hidden="true"></span>
+        <span>正在加载词条…</span>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

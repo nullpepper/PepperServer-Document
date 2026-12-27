@@ -1,23 +1,22 @@
-# PepperCraft 服务器文档
+# PepperCraft 玩家 Wiki
 
-[点击查看](https://docs.pepper.ltd/)
+基于 [Lorely-Wiki](https://github.com/Null-K/Lorely-Wiki) 构建的 **PepperCraft** 服务器静态 Wiki（在线访问：[https://docs.pepper.ltd](https://docs.pepper.ltd)）。
 
-## 关于本站内容
+## 目录结构
 
-站点面向玩家，只发布玩法、命令与规则说明，不包含服务端实现细节。
+- `content/`：所有 Markdown 词条（按分类目录组织：`start` / `travel` / `economy` / `gameplay` / `social` / `reference`，以及 `about.md`）
+- `src/config.js`：站点名称、强调色、服务器状态卡片、分类与「新手五步上手」清单配置
+- `public/`：品牌图标（`favicon.svg`）、场景图（`scenes/`）、像素图标（`sprites/`）及 `CNAME`
+- `docs/internal/`：内部设计稿（不随站点发布）
 
-- `docs/` 下的页面会被构建并公开发布。
-- `docs/placeholder-engine-design.md` 与 `docs/placeholder-engine-phase2-proposal.md` 是内部设计稿（含服务端实现、数据库与插件内部细节），已在 `docs/.vitepress/config.mts` 中通过 `srcExclude` 排除，不参与构建、不在站点上公开；文件仍保留在仓库内备查。
-- 新增内部文档时，请一并加入 `srcExclude`，或放在 `docs/` 之外的目录。
+## 本地开发与构建
 
-## 单文件合并版
-
-`docs/PepperCraft-玩家文档.md` 是各页面的单文件合并版（便于整篇阅读或导出），**由脚本生成，请勿手工编辑**：
+需要 Node.js 20.19+ 或 22.12+：
 
 ```bash
-npm run docs:merge   # 按章顺序合并 docs/ 下的 17 个页面，标题整体降一级
+npm install
+npm run dev      # 本地预览与热更新
+npm run build    # 生成静态站点至 dist/（同步生成旧版 /<slug>.html 兼容页）
+npm run preview  # 预览构建产物
+npm test         # 运行内置测试
 ```
-
-该页带 `search: false`，不进入站内搜索索引，避免与分页文档重复命中；它也不在侧边栏里，只能直接访问 `/PepperCraft-玩家文档.html`。
-
-`npm test` 会校验该文件是否与分页文档同步；改动任何分页文档后，记得重新运行一次 `npm run docs:merge`。

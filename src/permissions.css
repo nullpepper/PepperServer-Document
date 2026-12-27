@@ -1,0 +1,130 @@
+.mc-permissions {
+  container-type: inline-size;
+  margin: 16px 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  overflow-wrap: anywhere;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.mc-permissions figcaption {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 5px 16px;
+  background: var(--canvas);
+}
+.mc-permissions figcaption .icon { color: var(--green); }
+.mc-permissions label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+  min-height: 36px;
+  margin-left: auto;
+  font-size: 13px;
+  cursor: pointer;
+  user-select: none;
+}
+.mc-permissions input {
+  appearance: none;
+  cursor: pointer;
+  margin: 0;
+  padding: 3px;
+  width: 32px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--muted) 86%, var(--surface));
+  transition: var(--motion, background-color .16s);
+}
+.mc-permissions input::before {
+  content: '';
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--surface);
+  transition: var(--motion, transform .16s);
+}
+.mc-permissions input:checked { background: var(--green); }
+.mc-permissions input:checked::before { transform: translateX(14px); }
+.mc-permissions:has(input:checked) .is-same { display: none; }
+@media (forced-colors: active) {
+  .mc-permissions input { appearance: auto; width: auto; }
+  .mc-permissions input::before { display: none; }
+}
+
+.mc-permissions-scroll {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scroll-thumb) transparent;
+}
+.mc-permissions-scroll:focus-visible { outline: none; }
+.mc-permissions:has(.mc-permissions-scroll:focus-visible) { outline: 2px solid var(--green); outline-offset: 2px; }
+.mc-permissions table {
+  --label-width: clamp(76px, 29cqi, 224px);
+  --group-width: clamp(59px, 23cqi, 108px);
+  min-width: calc(var(--label-width) + var(--group-count) * var(--group-width));
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: center;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+/* With four or more groups, keep two columns readable beside the sticky labels. */
+.mc-permissions table:has(th:nth-child(5)) {
+  --label-width: clamp(88px, 29cqi, 224px);
+  --group-width: clamp(82px, (100cqi - var(--label-width)) / 2, 96px);
+}
+.mc-permissions :is(th, td) {
+  min-width: 0;
+  padding: 11px 8px;
+  border: 0;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  white-space: normal;
+}
+.mc-permissions th:first-child {
+  position: sticky;
+  left: 0;
+  width: var(--label-width);
+  text-align: left;
+  padding-inline: 16px 8px;
+}
+.mc-permissions table:has(th:nth-child(5)) th:first-child { box-shadow: 1px 0 var(--border); }
+.mc-permissions thead th { padding-block: 14px; font-size: 15px; }
+.mc-permissions thead th:first-child { font-size: 13px; font-weight: 500; color: var(--muted); }
+.mc-permissions tbody th { font-weight: 500; }
+.mc-permissions .mc-price { display: block; font-size: 13px; margin-top: 3px; font-weight: 500; color: var(--secondary); }
+.mc-permissions .mc-permission-node {
+  display: block;
+  margin-top: 2px;
+  font: 12px/1.35 ui-monospace, Consolas, monospace;
+  color: var(--muted);
+}
+.mc-permissions .mc-allowed { color: var(--green); stroke-width: 2.4; }
+.mc-permissions .mc-denied { color: var(--muted); }
+.mc-permissions .is-highlighted { background: color-mix(in srgb, var(--hover) 60%, var(--surface)); }
+.mc-permissions th.is-highlighted { color: var(--green); background: var(--active); }
+.mc-permissions .is-highlighted .mc-price { color: inherit; }
+@media (hover: hover) {
+  .mc-permissions tbody tr:hover > * { background: var(--canvas); }
+  .mc-permissions tbody tr:hover > .is-highlighted { background: var(--hover); }
+}
+@container (width < 490px) {
+  .mc-permissions figcaption { padding-inline: 10px; gap: 6px; font-size: 14px; }
+  .mc-permissions label { gap: 6px; font-size: 12px; }
+  .mc-permissions table { font-size: 13px; }
+  .mc-permissions :is(th, td) { padding: 10px 4px; }
+  .mc-permissions th:first-child { padding-inline: 10px 4px; }
+  .mc-permissions thead th { font-size: 14px; }
+  .mc-permissions .mc-price, .mc-permissions .mc-permission-node { font-size: 12px; }
+}
+@container (width < 305px) {
+  .mc-permissions table, .mc-permissions thead th { font-size: 12px; }
+  .mc-permissions th:first-child { padding-left: 6px; }
+  .mc-permissions figcaption { padding-inline: 7px; }
+}

@@ -1,0 +1,74 @@
+.item-tooltip {
+  /* 物品提示框配色，背景可用纯色或渐变。 */
+  --tooltip-bg: linear-gradient(135deg, #1b0c1b, #291229);
+  --tooltip-border: #5b3199;
+  --tooltip-shadow: 0 0 0 2px #14101df0, 0 8px 28px #10081f38;
+  --tooltip-divider: #ffffff24;
+  --tooltip-title: #fff;
+  --tooltip-text: #ccc7d8;
+  --tooltip-rarity: #ddc6ff;
+  --tooltip-rarity-bg: #b788ff22;
+  --tooltip-enchantments: #86e9ee;
+  --tooltip-lore: #d8aaff;
+  --tooltip-label: #b3a9c6;
+  --tooltip-value: #f2ecff;
+  --tooltip-link: #ddc6ff;
+  --tooltip-focus: #d8aaff;
+
+  position: fixed;
+  z-index: 45;
+  width: min(272px, 100% - 24px);
+  padding: 14px 16px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  overflow-wrap: anywhere;
+  color-scheme: dark;
+  color: var(--tooltip-text);
+  background: var(--tooltip-bg);
+  border: 1px solid var(--tooltip-border);
+  border-radius: 10px;
+  box-shadow: var(--tooltip-shadow);
+  font-size: 13px;
+  line-height: 1.6;
+  animation: var(--motion, item-reveal .12s ease-out);
+}
+@keyframes item-reveal { from { opacity: 0; } }
+.item-tooltip-title, .item-tooltip dl > div, .item-tooltip-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.item-tooltip-title { color: var(--tooltip-title); }
+.item-tooltip-title strong { font-size: 16px; font-weight: 600; }
+.item-tooltip-title span {
+  margin-left: auto;
+  color: var(--tooltip-rarity);
+  background: var(--tooltip-rarity-bg);
+  border-radius: 5px;
+  padding: 2px 7px;
+  font-size: 12px;
+}
+.item-tooltip p { margin: 9px 0 0; }
+.item-tooltip :is(.item-lore, .item-enchantments) { white-space: pre-wrap; }
+.item-tooltip .item-enchantments { color: var(--tooltip-enchantments); }
+.item-tooltip .item-lore { color: var(--tooltip-lore); font-style: italic; }
+.item-tooltip dl, .item-tooltip-actions {
+  margin: 10px 0 0;
+  border-top: 1px solid var(--tooltip-divider);
+  padding-top: 8px;
+}
+.item-tooltip dl > div { align-items: baseline; justify-content: space-between; }
+.item-tooltip dl > div + div { margin-top: 3px; }
+.item-tooltip dt { color: var(--tooltip-label); }
+.item-tooltip dd { margin: 0; color: var(--tooltip-value); text-align: right; }
+.item-tooltip-actions { justify-content: space-between; margin-bottom: -6px; }
+.item-tooltip-actions :is(button, a) {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  outline-color: var(--tooltip-focus);
+}
+.item-tooltip-actions button { justify-content: center; width: 40px; margin-left: -10px; }
+.item-tooltip-actions a { font-weight: 600; color: var(--tooltip-link); }
